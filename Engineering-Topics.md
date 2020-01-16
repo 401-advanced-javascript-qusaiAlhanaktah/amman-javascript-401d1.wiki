@@ -15,9 +15,9 @@
 
 **here is the best steps:**
 
-1. understand the problem
-2. plan
-3.divide the big problem to tiny problems.
+1. understand the problem.
+2. plan.
+3. divide the big problem to tiny problems.
 
 ## I read also how we spent our time with pointless and low-quality activities that doesn't help us to reach our true and real goals.
 **but, if you parented your time is worth $1000/hour how your life will be ??**
