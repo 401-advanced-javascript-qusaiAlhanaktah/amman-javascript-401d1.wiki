@@ -14,5 +14,5 @@
 **when the installation for external require files done they go to under _dependencies _title**
 
 # JS modules
-**we use these modules to organize our code into small files that define specific functionality. **
+**we use these modules to organize our code into small files that define specific functionality.**
 **so that when any problems happened or any update need to applied you will go to specific module instead of reading the whole code in one file.**
