@@ -15,7 +15,7 @@
 * `EADDRINUSE` - start a server on a PORT that is already in use
 * `ECONNREFUSED` - a connection was deliberately refused by the target machine
 * `ECONNRESET` - a connection was forcibly closed by a peer
-* `EEXIST - a file exists and the attempted action required that it didn’t
+* `EEXIST` - a file exists and the attempted action required that it didn’t
 * `EISDIR` - an action expected to act on a file but found a directory
 * `EMFILE` - too many files were open for your operating system to handle
 * `ENOENT` - an action expected a file, but did not find one
