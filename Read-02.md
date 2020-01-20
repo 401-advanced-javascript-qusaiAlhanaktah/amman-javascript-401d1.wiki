@@ -3,7 +3,9 @@
 ### Higher order functions: are treated as objects, it's operates on other functions they can take function as input or return one as output.
 
 # Objects and Inheritance
-### objects use prototype-based inheritance
+***objects use prototype-based inheritance, described by that when methods or properties are attached to object’s prototype they become available for use on that object and its descendants. But this process often takes place behind the scenes.***
+- `function()` becomes `class {}`
+- `call()` becomes `extends`
 
 # Handling Thrown Errors
 ### the function can throw errors.
