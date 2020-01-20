@@ -5,5 +5,11 @@
 # Objects and Inheritance
 ### objects use prototype-based inheritance
 
+# Handling Thrown Errors
+### the function can throw errors.
+**Un-handled errors will often crash and stop program execution, the idea is sooner the fails to make developer will find bugs and fix them.**
+***the JavaScript also has a syntax for handling this try{}catch(error){}***
+
+
 
 
