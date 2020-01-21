@@ -8,3 +8,10 @@ the call stack is always printed to screen when error is shown, which helps deve
 
 # The Callback Queue
 when an asynchronous is invoked, it is pushed onto v8 call stack, then makes a call to browser/Node.js API and passes on callback.
+
+# Javascript Promise Pattern (promises)
+promises are one way to manage asynchronous actions. simler with callback promise allows you execute some code and continue.
+unlike a callback the syntax feels and reads a bit more'inline'.
+
+# File System I/O
+it's a module has the a bility to create,read,update and delete files using different methods, which most of these method have synchronous and asynchronous implementations
