@@ -1,7 +1,7 @@
 ## SQL
 **it's normal database like: PostgreSQL, SQL server, Oracle...etc.which they store data in rows and columns and link related records as system of keys and pointers.**
 
-_these databases are highly structured, so have to create tables by identifying the columns, their data types and rules, then query the data using a SQL _
+_these databases are highly structured, so have to create tables by identifying the columns, their data types and rules, then query the data using a SQL._
 
 ## NoSQL
 **it's a database based on document storage. rather than have information about user their order history.document databases puts all that information into one record that can retrieve very quickly having all of data you want.**
