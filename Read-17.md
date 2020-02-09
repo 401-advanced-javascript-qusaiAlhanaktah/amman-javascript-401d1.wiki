@@ -8,8 +8,8 @@ _TCP is connection-oriented, and a connection between client and server is estab
 
 _A layer serves the layer above it and is served by the layer below it. For example, a layer that provides error-free communications across a network provides the path needed by applications above it, while it calls the next lower layer to send and receive packets that constitute the contents of that path. Two instances at the same layer are visualized as connected by a horizontal connection in that layer._
 
--   Layer	                        Function	                                   Examples
-1. Application	Provides high level data exchange for use in user application development   HTTP, SMTP, FTP, DHCP
-2. Transport	Provides process to process data exchange                                       TCP, UDP, µTP
-3. Internet	Maintains computer addressing and identification and manages packet routing	IPv4, IPv6, ICMP
-4. Link layer	Used to move packets between two different hosts	                        MAC, ARP, DSL, Ethernet
+-   Layer	                       >>Function<<	                                  (Examples)
+1. Application>>Provides high level data exchange for use in user application development<<(HTTP, SMTP, FTP, DHCP)
+2. Transport	>>Provides process to process data exchange           <<                    ( TCP, UDP, µTP)
+3. Internet	>>Maintains computer addressing and identification and manages packet routing<<	(IPv4, IPv6, ICMP)
+4. Link layer	>>Used to move packets between two different hosts	<<                        (MAC, ARP, DSL, Ethernet)
